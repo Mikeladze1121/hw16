@@ -1,0 +1,14 @@
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\bin\Debug\net8.0\hw16.exe
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\bin\Debug\net8.0\hw16.deps.json
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\bin\Debug\net8.0\hw16.runtimeconfig.json
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\bin\Debug\net8.0\hw16.dll
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\bin\Debug\net8.0\hw16.pdb
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\obj\Debug\net8.0\hw16.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\obj\Debug\net8.0\hw16.AssemblyInfoInputs.cache
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\obj\Debug\net8.0\hw16.AssemblyInfo.cs
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\obj\Debug\net8.0\hw16.csproj.CoreCompileInputs.cache
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\obj\Debug\net8.0\hw16.dll
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\obj\Debug\net8.0\refint\hw16.dll
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\obj\Debug\net8.0\hw16.pdb
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\obj\Debug\net8.0\hw16.genruntimeconfig.cache
+C:\Users\KUPATA\Desktop\It Step\Hw16\ConsoleApp1\hw16\obj\Debug\net8.0\ref\hw16.dll
